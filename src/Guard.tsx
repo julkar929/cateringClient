@@ -2,8 +2,8 @@
 import type { ReactNode } from 'react';
 import { useAuth } from './context/AuthContext.tsx';
 import { LoadingScreen } from './components/ui/Primitives.tsx';
-import { LoginPage } from './pages/AuthPages.tsx';
-import { UnauthorizedPage } from './pages/AboutContactPages.tsx';
+import { LoginPage } from './views/AuthPages.tsx';
+import { UnauthorizedPage } from './views/AboutContactPages.tsx';
 import type { UserRole } from '../shared/types.ts';
 
 export function ProtectedRoute({ role, children }: { role: UserRole; children: ReactNode }) {

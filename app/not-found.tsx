@@ -1,5 +1,5 @@
 'use client';
-import { NotFoundPage } from '../src/pages/AboutContactPages.tsx';
+import { NotFoundPage } from '../src/views/AboutContactPages.tsx';
 export default function Page() {
   return <NotFoundPage />;
 }
