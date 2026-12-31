@@ -87,7 +87,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 shrink-0 text-[#72B896]" />
-                <span>events@caterpro.com</span>
+                <a href="https://www.julkarnain.com" target="_blank" rel="noopener noreferrer" className="hover:underline">www.julkarnain.com</a>
               </li>
             </ul>
           </div>

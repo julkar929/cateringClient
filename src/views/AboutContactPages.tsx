@@ -139,7 +139,7 @@ export function ContactPage() {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="h-4 w-4 shrink-0 text-[#0F5132]" />
-                <span>events@caterpro.com</span>
+                <a href="https://www.julkarnain.com" target="_blank" rel="noopener noreferrer" className="hover:underline">www.julkarnain.com</a>
               </div>
             </div>
             <div className="rounded-lg border border-[#E2E6E3] bg-[#F6F7F5] p-5 text-xs text-[#434E49] leading-relaxed">
